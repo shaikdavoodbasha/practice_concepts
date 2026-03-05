@@ -30,7 +30,7 @@ class My_Home extends StatelessWidget {
               end: Alignment.bottomRight,
               colors: [
                 Color(0xFF41295A),
-    Color(0xFF2F0743),
+                Color(0xFF2F0743),
               ],
             ),
             // borderRadius: const BorderRadius.only(
