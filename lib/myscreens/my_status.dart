@@ -4,8 +4,10 @@ import 'package:my_app/myscreens/my_add.dart';
 import 'package:my_app/providers/my_providers.dart';
 import 'package:provider/provider.dart';
 
+
 class My_Stats extends StatelessWidget {
   const My_Stats({Key? key}) : super(key: key);
+
 
   @override
   Widget build(BuildContext context) {
@@ -15,7 +17,6 @@ class My_Stats extends StatelessWidget {
     final pendingTasks = totalTasks - completedTasks;
     final completionRate =
         totalTasks > 0 ? (completedTasks / totalTasks * 100) : 0.0;
-
     return Scaffold(
       backgroundColor: const Color(0xFFF5F9FF),
       appBar: AppBar(
@@ -28,13 +29,9 @@ class My_Stats extends StatelessWidget {
               end: Alignment.bottomRight,
               colors: [
                 Color(0xFF41295A),
-    Color(0xFF2F0743),
+                Color(0xFF2F0743),
               ],
             ),
-            // borderRadius: BorderRadius.only(
-            //   bottomLeft: Radius.circular(30),
-            //   bottomRight: Radius.circular(30),
-            // ),
           ),
         ),
         title: const Text(
